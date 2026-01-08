@@ -1,0 +1,17 @@
+﻿  main_app.cpp
+  imgui.cpp
+  imgui_demo.cpp
+  imgui_draw.cpp
+  imgui_impl_opengl3.cpp
+  imgui_impl_sdl3.cpp
+  imgui_tables.cpp
+  imgui_widgets.cpp
+  Matrix3x3.cpp
+  Matrix4x4.cpp
+  Quat.cpp
+  Generando código
+  Previous IPDB not found, fall back to full compilation.
+C:\Users\abeln\OneDrive\Documentos\GitHub\Mini-Escena-3D-\src\Matrix4x4.cpp(166): warning C4715: 'Matrix4x4::InverseTR': no todas las rutas de acceso de control devuelven un valor
+  All 2260 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  Generación de código finalizada
+  Lab3_AffineTransforms.vcxproj -> C:\Users\abeln\OneDrive\Documentos\GitHub\Mini-Escena-3D-\x64\Release\Lab3_AffineTransforms.exe
